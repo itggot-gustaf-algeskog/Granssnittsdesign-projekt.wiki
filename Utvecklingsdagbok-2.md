@@ -1,0 +1,13 @@
+# 2018-01-26
+
+## Vad har jag gjort idag?
+
+Jag har bestämt ett färgschema för min sida och även nu anpassat till mobilen korrekt genom även anpassning vid tiltning.
+
+## Vad har du lärt dig/vad var svårt?
+
+Jag har lärt mig hur man anpassar sidan för mobilen även när den är tiltad.
+
+## Vad ska du göra nästa gång?
+
+Jag ska börja lägga till knappar på sidan såsom "börja träna".
