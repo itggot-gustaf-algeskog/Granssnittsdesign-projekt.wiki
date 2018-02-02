@@ -25,3 +25,17 @@ Jag har lärt mig hur man anpassar sidan för mobilen även när den är tiltad.
 ## Vad ska du göra nästa gång?
 
 Jag ska börja lägga till knappar på sidan såsom "börja träna".
+
+# 2018-02-02
+
+## Vad har jag gjort idag?
+
+Jag har lagt till en knapp "Börja träna" samt lagt till en dropdown meny.
+
+## Vad har du lärt dig/vad var svårt?
+
+Jag har lärt mig hur man anpassar knappar och hur man gör en dropdown meny.
+
+## Vad ska du göra nästa gång?
+
+Fixa till min meny knapp så den ligger rätt samt anpassa det jag gjort till mobiler och om jag har tid så kommer jag börja lägga till artiklar.
