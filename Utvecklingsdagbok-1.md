@@ -39,3 +39,17 @@ Jag har lärt mig hur man anpassar knappar och hur man gör en dropdown meny.
 ## Vad ska du göra nästa gång?
 
 Fixa till min meny knapp så den ligger rätt samt anpassa det jag gjort till mobiler och om jag har tid så kommer jag börja lägga till artiklar.
+
+# 2018-03-16
+
+## Vad har jag gjort idag?
+
+Har fixat med stasis.
+
+## Vad har du lärt dig/vad var svårt?
+
+Hur man använder stasis och det var väldigt förvirrande från början och därför svårt.
+
+## Vad ska du göra nästa gång?
+
+Jag ska lägga till alla html filer och css filer till ett.
